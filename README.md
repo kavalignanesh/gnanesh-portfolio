@@ -17,7 +17,7 @@ Extract the ZIP and open `index.html` in your browser.
 - Replace the LinkedIn placeholder (`https://www.linkedin.com/`) with your actual profile URL.
 - Verify all GitHub project links.
 - The Local LLM Chatbot card has no repository link because one was not provided in the resume.
-- Add your resume PDF to this folder as `resume.pdf` if you want to add a resume-download link.
+- The resume download button links to `resume.pdf`. Replace that file with your latest PDF in future; keep the same filename.
 - Check the phone number and email address before publishing.
 
 Content is based on the resume provided in this conversation. The 98.57% value is not presented as model accuracy; it is a sample prediction confidence value.
