@@ -15,4 +15,11 @@ nav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => setNavigationOpen(false));
 });
 
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+        setNavigationOpen(false);
+        menu.focus();
+    }
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
