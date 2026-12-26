@@ -22,4 +22,11 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
+const mobileNavigation = window.matchMedia("(max-width: 760px)");
+mobileNavigation.addEventListener("change", (event) => {
+    if (!event.matches) {
+        setNavigationOpen(false);
+    }
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
