@@ -22,6 +22,16 @@ document.addEventListener("keydown", (event) => {
     }
 });
 
+document.addEventListener("click", (event) => {
+    if (
+        menu.getAttribute("aria-expanded") === "true" &&
+        !menu.contains(event.target) &&
+        !nav.contains(event.target)
+    ) {
+        setNavigationOpen(false);
+    }
+});
+
 const mobileNavigation = window.matchMedia("(max-width: 760px)");
 mobileNavigation.addEventListener("change", (event) => {
     if (!event.matches) {
