@@ -15,16 +15,22 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <style>
+        .skip-link { position: absolute; left: -10000px; top: auto; }
+        .skip-link:focus { left: 1rem; top: 1rem; z-index: 1000; padding: .75rem 1rem; background: white; color: #111; }
+    </style>
 </head>
 
 <body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
 
 <header>
     <a class="logo" href="#home" aria-label="GK home"><b>GK</b></a>
 
     <button id="menu" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">☰</button>
 
-    <nav id="nav">
+    <nav id="nav" aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
@@ -34,7 +40,7 @@
     </nav>
 </header>
 
-<main>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO SECTION -->
 <section class="hero wrap" id="home">
